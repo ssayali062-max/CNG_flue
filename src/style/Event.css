@@ -1,0 +1,66 @@
+.event-container {
+  width: 100%;
+  padding: 80px 70px;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 80px;
+  background: #f8f8f8;
+}
+
+.event-left {
+  width: 20%;
+} 
+
+.event-left h1 {
+ font-size: 44px;
+  font-style: italic;
+  color: #00263a;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+
+.contact-btn {
+  background: #43c1a3;
+  color: white;
+  border: none;
+  padding: 18px 30px;
+  border-radius: 35px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.event-right {
+  width: 70%;
+}
+
+.event-item {
+  display: flex;
+  gap: 40px;
+  padding: 30px 0;
+  border-top: 1px solid #d5d5d5;
+}
+
+.event-item:last-child {
+  border-bottom: 1px solid #d5d5d5;
+}
+
+.event-date {
+  min-width: 120px;
+  color: #43c1a3;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.event-details h3 {
+  margin: 0;
+  font-size: 30px;
+  color: #00263a;
+  font-weight: 500;
+}
+
+.event-details p {
+  margin-top: 10px;
+  color: #555;
+  font-size: 18px;
+}

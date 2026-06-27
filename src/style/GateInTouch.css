@@ -1,0 +1,101 @@
+.contact-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 40px;
+  display: flex;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.contact-left {
+  flex: 1;
+}
+
+.contact-left h1 {
+  font-size: 60px;
+  font-weight: 300;
+  color: #0d2b2c;
+}
+
+.contact-left h1 span {
+  color: #43c1a3;
+  font-style: italic;
+}
+
+.contact-left p {
+  color: #344;
+  line-height: 1.8;
+}
+
+.contact-left h3 {
+  margin-top: 30px;
+  color: #0d2b2c;
+}
+
+.green {
+  color: #43c1a3;
+}
+
+.contact-right {
+  flex: 1;
+}
+
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-right input,
+.contact-right textarea {
+  width: 100%;
+  border: none;
+  background: #edf3f3;
+  padding: 16px;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+}
+
+.checkbox-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.checkbox-section label {
+  font-size: 12px;
+  color: #555;
+      margin-left: -178px;
+}
+
+.send-btn {
+  margin-top: 15px;
+  width: 100%;
+  border: none;
+  background: #43c1a3;
+  color: white;
+  padding: 18px;
+  border-radius: 35px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  opacity: 0.9;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
